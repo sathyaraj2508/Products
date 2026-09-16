@@ -1,0 +1,308 @@
+1.Explain about your roles in automation testing?
+2.What are the libraries are available in robot framework?
+3.How do you parse the data or string in robot framework?
+4.How do you parse dynamically changing values in your framework?
+5.Hod do you compare the results of an API in Rest assured and what are the ways?
+6.How do you compare a specific parameter and block response body with your expected results in your rest framework?
+7.How do you validate the errors using logs, what mechanism you use to print the console logs?
+8.How do you capture the server logs into automation framework both robot and selenium.
+9.What are the tools you are using for deployment and how will you deploy.
+10.How do you locate an object in web application(how do you locate web elements)?Any tools you are using?
+11.What are the AI tools you have used and how it solved your automation?
+12.Tell me the versions of python and robot your working on?
+13.What is CI and CD ?
+14.Explain the Jenkins pipeline?
+15.What is GIT conflict and how do you handle?
+16.What are the HTTP error code are available?
+17.Explain 200,201,409,503 error codes.
+18.Tell some GIT commands that are used to pull and push end to end?
+19.How do you handle errors in UI and API automation?
+20.How do you validate DB details in your framework and how do you connect DB from robot, rest and selenium.
+21.What is the output of your reports will be in robot, rest and selenium?
+
+
+02-Sep-2026 Detect technoligies
+===============================
+1.Tell me about yourself.
+2.What you will validate whenever automating a new API.
+3.What performance testing you know and how you are doing?
+4.Explain the testing techniques.
+5.Have you ever prepared test strategy and what does it contains.
+6.Explain in detail BUG you missed and how you handled after that.
+7.What are the security testing you have performed and how?
+8.Developer says its a feature not bug when you have raised an issue.
+9.Explain your hybrid framework in detail
+10.Suppose you are having a chance to build a framework from scratch what is your approach.
+11.Differnce between TESTNG & Cucumber.
+12.What is the bottlenecks in performance testing & types of performance testing you have performed.
+13.How do you validate an API is properly updated at third party resources.
+14.Explain how the authentication is working in an API.
+15.What is headers & why mainly using headers for an API.
+16.Write a 8 test case using testing techniques for new elevator.
+17.Write a program to print iPhone and model number i/p:iphone11iphone12inphome14macbookairpro
+18.Write a program to print the number from 1 to 50 in that multiple of 3 should print buzz & multiple of 5 should print fizz.
+19.Explain your agile lifecycle.
+20.Suppose your have assigned with 3 projects with same deadline how do you handle and all 3 is high priority.
+21.Your juniors doing mistakes how do you correct them.
+22.The release date is tomorrow you have to complete your work at the same time you have to track your juniors work how do you handle the situation.
+
+
+
+Expleo Interview questions:
+===========================
+1.Tell me About yourself
+2.Write a program for string is palindrom or not?
+3.What is ploymarphisim?Explain with your framwork example.
+4.Diffrence betwwen list and set?
+5.What is encapsulation?Explain with your framwork example.
+6.What is locators and webelements?
+7.What is wait and explain the types and write syntax for waits.
+8.Write a xpath for FINDlogin button where the webpage as multiple login button.
+9.Write a code to get the green color from dynamic table.
+10.Write a code to get the name and mailid from the dynamic webtable.
+11.Write the code to get the dropdown which is not visible and present inside the div tags.
+12.Why are we using maven?
+
+Infosys round 1 interview questions:
+===========================
+1.Tell me about yourself?
+2.Explain your project?
+3.Explain your UI and Rest assured framework?What reporting using .
+4.Write a program to remove duplicates and print the array size?{2,3,2,7,8}
+5.Write a cod for request specification to using post method?
+6.What are headers and why we are using?
+7.What is query parameter and path parameter?
+8.Write a xpath for 3rd search history in google?It always should display the third search history.
+9.Write a program to fin min and max from the array?{7,1000,8,1,66}
+10.What is POJO class? how do use it in framework?
+11.Explain about AI and where are you using in automation?
+
+Infosys round 2 interview questions:
+====================================
+1.Tell me about yourself and Project explanation.
+2.Explain your framework and roles and responsibilities.
+3.What is shadow DOM?
+4.How to take Screen shot on specific area in webpage.
+5.Diffrence between selenium click and JavaScript executer click.
+6.What is headless method and write a syntax for headless method.
+7.Explain about AI and where it is used in your project or framework.
+8.What is prompt engineering.
+9.What is LLM model and how it works?
+10.What is AI agents? Have you ever implements AI agents?
+11.Explain any AI tools how it works ex. Claude, Copilot, ChatGPT.
+12.What is Sprint retrospective?
+13.What is IRETRYANALZER and how it is used.
+14.Diffrence between POM and katalon object model.
+
+TCS walk in interview questions:
+===================================
+Tell me about yourself?
+When did you start to automate a requirement?
+Explain how to automate an API.
+Difference between Query Parameter and Path Parameter?
+What are the HTTP methods? Explain.
+What are the status codes available? Explain.
+Write a Java program to reverse words present in the array.
+Input: {raj, ravi, hari}
+Explain your framework and its structure.
+How did you handle windows in Selenium? Write the code for that.
+Write a Java program to count the number of occurrences in a string using HashMap.
+Difference between ArrayList and LinkedList.
+Difference between Set and Map.
+Write the code for the Screenshot method in Selenium.
+What is Encapsulation? Explain it in the framework.
+Consider you are receiving an "OK" response from the server but not receiving a 200 status code during API testing. What will you do?
+Explain the BDD approach and framework structure.
+What is an Endpoint URL? How is it handled?.
+
+TCS Walk-in interview Questions for Selenium Automation:
+=======================================================
+1.Tell me about yourself?
+2.When did You start to automate a requirement?
+3.Explain how to automate an API?
+4.Difference between Query Parameter and path parameter?
+5.What are the HTTP methods and explain?
+6.What are the status codes are available and explain.
+7.Write a java program to reverse words present in the array? input {raj,ravi,hari}.
+8.Explain about your framework and structure.
+9.How did You handle windows in selenium and write the code for that?
+10.Write a java program to count the no of occurrence in a string using HashMap?
+11.Diffrence between ArrayList and LinkedList?
+12.Diffrence between Set and Map?
+13.Write a code for ScreenShot method in selenium?
+14.What is Encapsulation and explain in Framework?
+15.Consider Your receiving a "ok" response from server but not received "200 status code" during a API testing? In this case what will you do?
+16.Explain about BDD approach and framework Structure?
+
+Coforege:
+======
+2. Have you created a framework from scratch? What are challenges you have faced while working with framework?
+3. Difference between StringBuffer and StringBuilder
+4. Program to remove duplicate elements from an ArrayList
+5. Where have you used Inheritance in your
+framework?
+6. How would you handle authentication popup using Selenium?
+7. How many test cases you have automated in a single sprint?
+8. Difference between RequestSpecification and ResponseSpecification in REST Assured (write code & explain it)
+9. Difference between 500 vs 503 API status code
+Round 2: (Technical)
+1. Given a string, remove all the duplicate elements from a string
+2. Write code to fetch the username and password from a properties file
+3. What is the use of GroupBy in SQL?
+4. Suppose you logged a bug, and the developer says
+it's not a bug-how would you convince them that it is?
+5. Suppose a JS alert appears randomly on a webpage when clicking a button (you cannot predict when it will appear). How would you ensure it is accepted automatically using Selenium?
+6. What is Stale Element Exception?
+7. Have you tested GraphQL API? Explain how you did it
+8. How many string objects will be created: String s1 new String("JAVA");
+9. Difference between finally and finalize in Java
+10. Use of protected access modifier?
+11. How would you achieve thread safety in your framework when running tests in parallel?
+
+
+
+: Difference between StringBuffer and StringBuilder
+String buffer : String buffer is Syncronized and thread safe (This means it guarantees that if two threads try to modify the string at the exact same time, they won't corrupt the data.).Designed for multi-threaded environments.Slower because of the overhead of synchronization.
+StringBuffer sb = new StringBuffer("Hello");
+ 
+String builder is not syncronized, If two threads access it concurrently, it can lead to data inconsistency or errors.Faster in single-threaded environments.
+StringBuilder sb = new StringBuilder("Hello");
+ 
+The Rule of Thumb: > Always default to StringBuilder unless you are explicitly working with multiple threads modifying the same string object simultaneously.
+ 
+ 
+Round 1: (Technical)
+: Explain about your project, how long is your sprint ?
+: Have you created a framework from scratch ? What are challenges you have faced while working with framework ?
+: Program to remove duplicate elements from an arraylist.
+package JavaPrograms;
+ 
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
+ 
+public class RemoveDuplicatesArraylist {
+ 
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ArrayList<String> list=new ArrayList<>();
+		list.add("Apple");
+		list.add("Orange");
+		list.add("banana");
+		list.add("Apple");
+		list.add("Mango");
+		list.add("banana");
+		//Best performance when and maintains insertion order
+	    LinkedHashSet<String> set=new LinkedHashSet<String>(list);
+	    //LinkedHashSet
+	   ArrayList<String> uniquelist=new ArrayList<String>(set);
+	   System.out.println("Duplicates removed" + uniquelist);
+ 
+	}
+
+ 
+}
+: Where have you used Inheritance in your framework?
+In standard selenium java automation framework ,inheritance is one of the most heavily used object oriented programming conceupts.It is primarily used to eliminate code duplication, enforces a clean structure, and shares common behaviour across test cases and page obejcts.
+ 
+Ex: Every single test case class extends a central BaseTest class. This allows all test methods to automatically inherit setup, teardown, and WebDriver instance management without rewriting the code in every file.
+ 
+
+: How would you handle authentication popup using selenium ?
+: How many testcases you have automated in a single sprint.
+In a typical 2-weeks sprint, i automate around 20-25  test cases depending on the complexity. I fcous on satble and reusable automation using selenum java, TESTNG, Page obeject model framework. Simple UI validation can be automated quickly, while complex workflows involving API validation,database checks, multiple winodows , dynamic elements take more time. Before automation i analyze the user stores,identify reusable components,prepare locators and test data then automate with selenium java and testNG framework.
+
+: Difference between RequestSpecification, ResponseSpecification in REST Assured write code & explain it
+:Difference between 500 vs 503 API Status code
+Round 2 (Technical)
+: Given a string, remove all the duplicate elements from a string
+package JavaPrograms;
+ 
+import java.util.Scanner;
+ 
+public class RemoveAllDuplicates {
+ 
+	public static void main(String[] args) {
+		//input = Automation
+		//output=umin (repeated characters will be removed
+		// TODO Auto-generated method stub
+		Scanner sc =new Scanner(System.in);
+		System.out.println("Enter the string");
+		String a=sc.nextLine();
+		String s1="";
+		int count=0;
+		for(int i=0;i<a.length();i++) {
+			char ch1=a.charAt(i);
+			count=0;
+			for(int j=0;j<a.length();j++) {
+				char ch2=a.charAt(j);
+				if(ch1==ch2) {
+					 count++;
+				}
+			}if(count==1) {
+			s1=s1+Character.toString(ch1);
+			}
+			else
+			{
+				a=a.replaceAll(Character.toString(ch1),"");
+				i--;
+			}
+		}
+		System.out.println(s1);
+ 
+	}
+ 
+}
+ 
+ 
+
+: Write code to fetch the username, password from properties file
+ 
+
+: What is use of GroupBy in SQL.
+: Suppose you logged a bug, developer says it's not a bug how would you convince developer that it's a bug.
+: Suppose a JS alert is coming on a webpage ,it appears randomly when you click some random button (you cannot predict when it will come),then how would you make sure that alert is accepted automatically by selenium.
+ 
+ 
+Ans:When a JavaScript alert appears randomly, Selenium tests can fail if the alert isn’t handled. To ensure stability, you need to automatically detect and accept alerts whenever they pop up.
+: What is Stale Element exception.
+A element which is located previously in the DOM is no longer availble dure to DOM changes or page refresh.
+: Have you tested GRAPHQL API. Explain how you did it ?
+: How many string objects will be created: String
+PWC :
+Round 1 - Automation Framework & Selenium
+→ How would you architect a robust and scalable Selenium test framework using Java and TestNG? 
+→ What techniques do you use to identify and interact with web elements whose attributes (like IDs) change on every page refresh?
+→ Describe the Page Object Model (POM) approach. Can you demonstrate it by creating a simple login page class?
+How do you configure and execute tests across multiple browsers and environments?
+→
+What strategy do you follow to enable parallel execution of test cases in TestNG?
+→ How do you automatically capture screenshots on test failures and include them in Extent Reports? → 
+Is it possible to automate file upload and file download scenarios in Selenium? How do you handle them?
+What is your process for API testing? Have you implemented automation using Rest Assured or Postman?
+→ Explain the different types of waits available in Selenium and their appropriate use cases.
+→ How do you manage browser alerts, pop-up windows, and iframe handling during Ul automation?
+→ How do you verify and validate JSON responses from REST APIs using Java?
+→ What are the key differences between a Jenkins freestyle project and a Jenkins pipeline job?
+Round 2 - Coding, Framework & Cl/CD
+→ Can you write a Java program to reverse a string or determine whether a string is a palindrome?
+→ How do you investigate and fix flaky or inconsistent automation failures?
+→ Describe how you integrate your automation framework with CI tools such as Jenkins or GitHub Actions.
+Explain your hands-on experience with data-driven testing using formats like Excel, CSV, or JSON.
+→ What practices do you follow to keep your automation code clean, reusable, and easy to
+
+
+
+For UI automation, we use a Selenium-Cucumber hybrid framework with the Page Object Model. The execution starts from testng.xml, which triggers the Cucumber runner. The runner executes the feature files, maps each step to the Step Definitions, and the Step Definitions call the Page Object classes. The Page Objects interact with the CRM application using Selenium WebDriver. Reusable utilities such as ConfigReader, WaitUtil, ScreenshotUtil, and ExcelUtil support the framework, and execution results are published through Extent Reports and Jenkins.
+For API automation, we use a REST Assured BDD framework integrated with TestNG. The execution starts from testng.xml, which initializes the BaseTest, reads configuration values, and creates reusable RequestSpecification and ResponseSpecification objects. The test prepares the payload and follows the given(), when(), then() pattern to send requests and validate responses. In our telecom project, the APIs communicate with BGWATT, which integrates with the third-party sandbox and updates BGWATT DB. EXIBS and RRBS apply business rules, promotions, allowances, and provisioning logic. We validate the API responses along with SQL database updates to ensure end-to-end data consistency.
+
+1.Explain about your framework?
+"In my project, we use a Hybrid Automation Framework developed using Selenium WebDriver, Java, TestNG, Maven, and Page Object Model.
+We follow the Page Object Model design pattern where all web elements and their actions are maintained in separate page classes. This helps improve maintainability and reusability.
+Test cases are written using TestNG. TestNG helps us with test execution, prioritization, grouping, parallel execution, and reporting.
+Maven is used as the build management tool to manage dependencies and execute test suites.
+Configuration-related data such as application URLs, browser details, usernames, and passwords are maintained in property files.
+Test data is maintained in Excel files and read using Apache POI.
+We generate execution reports using Extent Reports and capture screenshots automatically whenever a test fails.
+For Continuous Integration, our framework is integrated with Jenkins, which triggers automated execution based on schedules or code deployments.
+The framework follows a reusable utility-based architecture where common functionalities like waits, screenshot capture, browser initialization, and Excel reading are maintained as utility classes."
